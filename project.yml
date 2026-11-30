@@ -1,0 +1,23 @@
+name: GDriveManager
+options:
+  bundleIdPrefix: com.local.gdrive
+  deploymentTarget:
+    iOS: "16.0"
+targets:
+  GDriveManager:
+    type: application
+    platform: iOS
+    sources:
+      - GDriveManager
+    info:
+      path: GDriveManager/Info.plist
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.local.gdrive.manager
+        ARCHS: arm64
+        ONLY_ACTIVE_ARCH: NO
+        CODE_SIGNING_ALLOWED: NO
+        CODE_SIGNING_REQUIRED: NO
+        CODE_SIGN_IDENTITY: ""
+        SWIFT_VERSION: "5.9"
+        TARGETED_DEVICE_FAMILY: "1"
